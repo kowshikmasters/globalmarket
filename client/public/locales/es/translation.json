@@ -1,0 +1,29 @@
+{
+  "title": "GlobalMarket",
+  "tagline": "Compra en todo el mundo",
+  "searchPlaceholder": "Buscar productos...",
+  "noResults": "No se encontraron resultados.",
+  "loading": "Cargando...",
+  "categories": {
+    "all": "Todos",
+    "electronics": "Electrónica",
+    "clothing": "Ropa",
+    "home": "Hogar",
+    "outdoor": "Exterior"
+  },
+  "pagination": {
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "pageOf": "Página {{current}} de {{total}}"
+  },
+  "product": {
+    "addToCart": "Agregar al carrito",
+    "backToProducts": "← Volver a productos",
+    "category": "Categoría",
+    "price": "Precio"
+  },
+  "currency": {
+    "USD": "$",
+    "EUR": "€"
+  }
+}

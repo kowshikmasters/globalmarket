@@ -1,0 +1,29 @@
+{
+  "title": "GlobalMarket",
+  "tagline": "Shop the world",
+  "searchPlaceholder": "Search products...",
+  "noResults": "No results found.",
+  "loading": "Loading...",
+  "categories": {
+    "all": "All",
+    "electronics": "Electronics",
+    "clothing": "Clothing",
+    "home": "Home",
+    "outdoor": "Outdoor"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "pageOf": "Page {{current}} of {{total}}"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "backToProducts": "← Back to products",
+    "category": "Category",
+    "price": "Price"
+  },
+  "currency": {
+    "USD": "$",
+    "EUR": "€"
+  }
+}
